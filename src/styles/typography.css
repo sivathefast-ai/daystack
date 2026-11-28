@@ -1,0 +1,95 @@
+/* ==========================================================================
+ * Design System — Typography Utilities
+ * Exact size, line-height, weight, and style definitions for all 68 styles
+ * documented in knowledge/foundations/typography.md.
+ * ========================================================================== */
+
+/* Display 2xl — 72px / 90px */
+.type-display-2xl-regular { font-size: 4.5rem; line-height: 5.625rem; font-weight: 400; letter-spacing: -0.02em; }
+.type-display-2xl-medium { font-size: 4.5rem; line-height: 5.625rem; font-weight: 500; letter-spacing: -0.02em; }
+.type-display-2xl-semibold { font-size: 4.5rem; line-height: 5.625rem; font-weight: 600; letter-spacing: -0.02em; }
+.type-display-2xl-bold { font-size: 4.5rem; line-height: 5.625rem; font-weight: 700; letter-spacing: -0.02em; }
+
+/* Display xl — 60px / 72px */
+.type-display-xl-regular { font-size: 3.75rem; line-height: 4.5rem; font-weight: 400; letter-spacing: -0.02em; }
+.type-display-xl-medium { font-size: 3.75rem; line-height: 4.5rem; font-weight: 500; letter-spacing: -0.02em; }
+.type-display-xl-semibold { font-size: 3.75rem; line-height: 4.5rem; font-weight: 600; letter-spacing: -0.02em; }
+.type-display-xl-bold { font-size: 3.75rem; line-height: 4.5rem; font-weight: 700; letter-spacing: -0.02em; }
+
+/* Display lg — 48px / 60px */
+.type-display-lg-regular { font-size: 3rem; line-height: 3.75rem; font-weight: 400; letter-spacing: -0.02em; }
+.type-display-lg-medium { font-size: 3rem; line-height: 3.75rem; font-weight: 500; letter-spacing: -0.02em; }
+.type-display-lg-semibold { font-size: 3rem; line-height: 3.75rem; font-weight: 600; letter-spacing: -0.02em; }
+.type-display-lg-bold { font-size: 3rem; line-height: 3.75rem; font-weight: 700; letter-spacing: -0.02em; }
+
+/* Display md — 36px / 44px */
+.type-display-md-regular { font-size: 2.25rem; line-height: 2.75rem; font-weight: 400; letter-spacing: -0.02em; }
+.type-display-md-medium { font-size: 2.25rem; line-height: 2.75rem; font-weight: 500; letter-spacing: -0.02em; }
+.type-display-md-semibold { font-size: 2.25rem; line-height: 2.75rem; font-weight: 600; letter-spacing: -0.02em; }
+.type-display-md-bold { font-size: 2.25rem; line-height: 2.75rem; font-weight: 700; letter-spacing: -0.02em; }
+
+/* Display sm — 30px / 38px (and 30px / 44px Medium italic) */
+.type-display-sm-regular { font-size: 1.875rem; line-height: 2.375rem; font-weight: 400; letter-spacing: -0.02em; }
+.type-display-sm-medium { font-size: 1.875rem; line-height: 2.375rem; font-weight: 500; letter-spacing: -0.02em; }
+.type-display-sm-semibold { font-size: 1.875rem; line-height: 2.375rem; font-weight: 600; letter-spacing: -0.02em; }
+.type-display-sm-bold { font-size: 1.875rem; line-height: 2.375rem; font-weight: 700; letter-spacing: -0.02em; }
+.type-display-sm-medium-italic { font-size: 1.875rem; line-height: 2.75rem; font-weight: 500; font-style: italic; letter-spacing: -0.02em; }
+
+/* Display xs — 24px / 32px (and 24px / 36px Medium italic) */
+.type-display-xs-regular { font-size: 1.5rem; line-height: 2rem; font-weight: 400; }
+.type-display-xs-medium { font-size: 1.5rem; line-height: 2rem; font-weight: 500; }
+.type-display-xs-semibold { font-size: 1.5rem; line-height: 2rem; font-weight: 600; }
+.type-display-xs-bold { font-size: 1.5rem; line-height: 2rem; font-weight: 700; }
+.type-display-xs-medium-italic { font-size: 1.5rem; line-height: 2.25rem; font-weight: 500; font-style: italic; }
+
+/* Text xl — 20px / 30px */
+.type-text-xl-regular { font-size: 1.25rem; line-height: 1.875rem; font-weight: 400; }
+.type-text-xl-medium { font-size: 1.25rem; line-height: 1.875rem; font-weight: 500; }
+.type-text-xl-semibold { font-size: 1.25rem; line-height: 1.875rem; font-weight: 600; }
+.type-text-xl-bold { font-size: 1.25rem; line-height: 1.875rem; font-weight: 700; }
+.type-text-xl-regular-italic { font-size: 1.25rem; line-height: 1.875rem; font-weight: 400; font-style: italic; }
+.type-text-xl-medium-italic { font-size: 1.25rem; line-height: 1.875rem; font-weight: 500; font-style: italic; }
+.type-text-xl-semibold-italic { font-size: 1.25rem; line-height: 1.875rem; font-weight: 600; font-style: italic; }
+.type-text-xl-bold-italic { font-size: 1.25rem; line-height: 1.875rem; font-weight: 700; font-style: italic; }
+.type-text-xl-regular-underlined { font-size: 1.25rem; line-height: 1.875rem; font-weight: 400; text-decoration: underline; }
+
+/* Text lg — 18px / 28px */
+.type-text-lg-regular { font-size: 1.125rem; line-height: 1.75rem; font-weight: 400; }
+.type-text-lg-medium { font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; }
+.type-text-lg-semibold { font-size: 1.125rem; line-height: 1.75rem; font-weight: 600; }
+.type-text-lg-bold { font-size: 1.125rem; line-height: 1.75rem; font-weight: 700; }
+.type-text-lg-regular-italic { font-size: 1.125rem; line-height: 1.75rem; font-weight: 400; font-style: italic; }
+.type-text-lg-medium-italic { font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; font-style: italic; }
+.type-text-lg-semibold-italic { font-size: 1.125rem; line-height: 1.75rem; font-weight: 600; font-style: italic; }
+.type-text-lg-bold-italic { font-size: 1.125rem; line-height: 1.75rem; font-weight: 700; font-style: italic; }
+.type-text-lg-regular-underlined { font-size: 1.125rem; line-height: 1.75rem; font-weight: 400; text-decoration: underline; }
+.type-text-lg-medium-underlined { font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; text-decoration: underline; }
+.type-text-lg-semibold-underlined { font-size: 1.125rem; line-height: 1.75rem; font-weight: 600; text-decoration: underline; }
+
+/* Text md — 16px / 24px */
+.type-text-md-regular { font-size: 1rem; line-height: 1.5rem; font-weight: 400; }
+.type-text-md-medium { font-size: 1rem; line-height: 1.5rem; font-weight: 500; }
+.type-text-md-semibold { font-size: 1rem; line-height: 1.5rem; font-weight: 600; }
+.type-text-md-bold { font-size: 1rem; line-height: 1.5rem; font-weight: 700; }
+.type-text-md-regular-italic { font-size: 1rem; line-height: 1.5rem; font-weight: 400; font-style: italic; }
+.type-text-md-medium-italic { font-size: 1rem; line-height: 1.5rem; font-weight: 500; font-style: italic; }
+.type-text-md-semibold-italic { font-size: 1rem; line-height: 1.5rem; font-weight: 600; font-style: italic; }
+.type-text-md-bold-italic { font-size: 1rem; line-height: 1.5rem; font-weight: 700; font-style: italic; }
+.type-text-md-regular-underlined { font-size: 1rem; line-height: 1.5rem; font-weight: 400; text-decoration: underline; }
+.type-text-md-medium-underlined { font-size: 1rem; line-height: 1.5rem; font-weight: 500; text-decoration: underline; }
+.type-text-md-semibold-underlined { font-size: 1rem; line-height: 1.5rem; font-weight: 600; text-decoration: underline; }
+
+/* Text sm — 14px / 20px */
+.type-text-sm-regular { font-size: 0.875rem; line-height: 1.25rem; font-weight: 400; }
+.type-text-sm-medium { font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; }
+.type-text-sm-semibold { font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; }
+.type-text-sm-bold { font-size: 0.875rem; line-height: 1.25rem; font-weight: 700; }
+.type-text-sm-regular-underlined { font-size: 0.875rem; line-height: 1.25rem; font-weight: 400; text-decoration: underline; }
+.type-text-sm-medium-underlined { font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; text-decoration: underline; }
+.type-text-sm-semibold-underlined { font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; text-decoration: underline; }
+
+/* Text xs — 12px / 18px */
+.type-text-xs-regular { font-size: 0.75rem; line-height: 1.125rem; font-weight: 400; }
+.type-text-xs-medium { font-size: 0.75rem; line-height: 1.125rem; font-weight: 500; }
+.type-text-xs-semibold { font-size: 0.75rem; line-height: 1.125rem; font-weight: 600; }
+.type-text-xs-bold { font-size: 0.75rem; line-height: 1.125rem; font-weight: 700; }

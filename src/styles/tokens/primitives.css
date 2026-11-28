@@ -1,0 +1,378 @@
+/* ==========================================================================
+ * Design System — Primitive Tokens (Tier 1)
+ * Mode-independent raw values.
+ *
+ * Sources:
+ * - knowledge/tokens/primitive.md (spacing, widths, radii)
+ * - knowledge/foundations/elevation.md (shadow, focus ring, blur scales)
+ * - knowledge/references/validation.md (color palette families)
+ * - knowledge/tokens/light.md & dark.md (explicit hex values: #FFFFFF, #000000,
+ *   #0C111D, #242E36, #000100, #001935, #A6A6A6)
+ *
+ * Note: Raw palette hexes & shadow dimensions below use standard Untitled UI
+ * defaults where the knowledge export omitted raw values. Edit these palettes
+ * here to update every semantic and component token downstream.
+ * ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+   * Base Colors
+   * ------------------------------------------------------------------------ */
+  --palette-white: #ffffff;
+  --palette-black: #000000;
+  --palette-transparent: transparent;
+
+  /* Explicit fixed hex tokens from knowledge/tokens/light.md */
+  --palette-app-store-badge-border: #a6a6a6;
+  --palette-social-x: #242e36;
+  --palette-social-instagram: #000100;
+  --palette-social-tumblr: #001935;
+
+  /* ------------------------------------------------------------------------
+   * Gray (Light Mode)
+   * ------------------------------------------------------------------------ */
+  --palette-gray-light-25: #fcfcfd;
+  --palette-gray-light-50: #f9fafb;
+  --palette-gray-light-100: #f2f4f7;
+  --palette-gray-light-200: #eaecf0;
+  --palette-gray-light-300: #d0d5dd;
+  --palette-gray-light-400: #98a2b3;
+  --palette-gray-light-500: #667085;
+  --palette-gray-light-600: #475467;
+  --palette-gray-light-700: #344054;
+  --palette-gray-light-800: #182230;
+  --palette-gray-light-900: #101828;
+  --palette-gray-light-950: #0c111d;
+
+  /* ------------------------------------------------------------------------
+   * Gray (Dark Mode)
+   * Note: #0C111D matches alpha-white base in knowledge/tokens/dark.md
+   * ------------------------------------------------------------------------ */
+  --palette-gray-dark-25: #fafafa;
+  --palette-gray-dark-50: #f5f5f6;
+  --palette-gray-dark-100: #f0f1f1;
+  --palette-gray-dark-200: #ececed;
+  --palette-gray-dark-300: #cecfd2;
+  --palette-gray-dark-400: #94969c;
+  --palette-gray-dark-500: #85888e;
+  --palette-gray-dark-600: #61646c;
+  --palette-gray-dark-700: #333741;
+  --palette-gray-dark-800: #1f242f;
+  --palette-gray-dark-900: #161b26;
+  --palette-gray-dark-950: #0c111d;
+
+  /* ------------------------------------------------------------------------
+   * Brand (Untitled UI Brand Palette — edit here to rebrand)
+   * ------------------------------------------------------------------------ */
+  --palette-brand-25: #fcfaff;
+  --palette-brand-50: #f9f5ff;
+  --palette-brand-100: #f4ebff;
+  --palette-brand-200: #e9d7fe;
+  --palette-brand-300: #d6bbfb;
+  --palette-brand-400: #b692f6;
+  --palette-brand-500: #9e77ed;
+  --palette-brand-600: #7f56d9;
+  --palette-brand-700: #6941c6;
+  --palette-brand-800: #53389e;
+  --palette-brand-900: #42307d;
+  --palette-brand-950: #2c1c5f;
+
+  /* ------------------------------------------------------------------------
+   * Intent Palettes: Error, Warning, Success
+   * ------------------------------------------------------------------------ */
+  --palette-error-25: #fffbfa;
+  --palette-error-50: #fef3f2;
+  --palette-error-100: #fee4e2;
+  --palette-error-200: #fecdca;
+  --palette-error-300: #fda29b;
+  --palette-error-400: #f97066;
+  --palette-error-500: #f04438;
+  --palette-error-600: #d92d20;
+  --palette-error-700: #b42318;
+  --palette-error-800: #912018;
+  --palette-error-900: #7a271a;
+  --palette-error-950: #55160c;
+
+  --palette-warning-25: #fffcf5;
+  --palette-warning-50: #fffaeb;
+  --palette-warning-100: #fef0c7;
+  --palette-warning-200: #fedf89;
+  --palette-warning-300: #fec84b;
+  --palette-warning-400: #fdb022;
+  --palette-warning-500: #f79009;
+  --palette-warning-600: #dc6803;
+  --palette-warning-700: #b54708;
+  --palette-warning-800: #93370d;
+  --palette-warning-900: #7a2e0e;
+  --palette-warning-950: #4e1d09;
+
+  --palette-success-25: #f6fef9;
+  --palette-success-50: #ecfdf3;
+  --palette-success-100: #dcfae6;
+  --palette-success-200: #abefc6;
+  --palette-success-300: #75e0a7;
+  --palette-success-400: #47cd89;
+  --palette-success-500: #17b26a;
+  --palette-success-600: #079455;
+  --palette-success-700: #067647;
+  --palette-success-800: #085d3a;
+  --palette-success-900: #074d31;
+  --palette-success-950: #053321;
+
+  /* ------------------------------------------------------------------------
+   * Extended Utility Palettes (used in light.md / dark.md / badges / tags)
+   * ------------------------------------------------------------------------ */
+  --palette-gray-blue-50: #f8f9fc;
+  --palette-gray-blue-100: #eaecf5;
+  --palette-gray-blue-200: #d5d9eb;
+  --palette-gray-blue-300: #b3b8db;
+  --palette-gray-blue-400: #717bbc;
+  --palette-gray-blue-500: #4e5ba6;
+  --palette-gray-blue-600: #3e4784;
+  --palette-gray-blue-700: #363f72;
+  --palette-gray-blue-800: #293056;
+  --palette-gray-blue-900: #101323;
+  --palette-gray-blue-950: #0d0f1c;
+
+  --palette-blue-light-50: #f0f9ff;
+  --palette-blue-light-100: #e0f2fe;
+  --palette-blue-light-200: #b9e6fe;
+  --palette-blue-light-300: #7cd4fd;
+  --palette-blue-light-400: #36bffa;
+  --palette-blue-light-500: #0ba5ec;
+  --palette-blue-light-600: #0086c9;
+  --palette-blue-light-700: #026aa2;
+  --palette-blue-light-800: #065986;
+  --palette-blue-light-900: #0b4a6f;
+  --palette-blue-light-950: #062c41;
+
+  --palette-blue-50: #eff8ff;
+  --palette-blue-100: #d1e9ff;
+  --palette-blue-200: #b2ddff;
+  --palette-blue-300: #84caff;
+  --palette-blue-400: #53b1fd;
+  --palette-blue-500: #2e90fa;
+  --palette-blue-600: #1570ef;
+  --palette-blue-700: #175cd3;
+  --palette-blue-800: #1849a9;
+  --palette-blue-900: #194185;
+  --palette-blue-950: #102a56;
+
+  --palette-blue-dark-50: #eff4ff;
+  --palette-blue-dark-100: #d1e0ff;
+  --palette-blue-dark-200: #b2ccff;
+  --palette-blue-dark-300: #84adff;
+  --palette-blue-dark-400: #528bff;
+  --palette-blue-dark-500: #2970ff;
+  --palette-blue-dark-600: #155eef;
+  --palette-blue-dark-700: #004eeb;
+  --palette-blue-dark-800: #0040c1;
+  --palette-blue-dark-900: #00359e;
+  --palette-blue-dark-950: #002266;
+
+  --palette-indigo-50: #eef4ff;
+  --palette-indigo-100: #e0eaff;
+  --palette-indigo-200: #c7d7fe;
+  --palette-indigo-300: #a4bcfd;
+  --palette-indigo-400: #8098f9;
+  --palette-indigo-500: #6172f3;
+  --palette-indigo-600: #444ce7;
+  --palette-indigo-700: #3538cd;
+  --palette-indigo-800: #2d31a6;
+  --palette-indigo-900: #2d3282;
+  --palette-indigo-950: #1f235b;
+
+  --palette-purple-50: #f4f3ff;
+  --palette-purple-100: #ebe9fe;
+  --palette-purple-200: #d9d6fe;
+  --palette-purple-300: #bdb4fe;
+  --palette-purple-400: #9b8afb;
+  --palette-purple-500: #7a5af8;
+  --palette-purple-600: #6938ef;
+  --palette-purple-700: #5925dc;
+  --palette-purple-800: #4a1fb8;
+  --palette-purple-900: #3e1c96;
+  --palette-purple-950: #27115f;
+
+  --palette-fuchsia-50: #fdf4ff;
+  --palette-fuchsia-100: #fbe8ff;
+  --palette-fuchsia-200: #f6d0fe;
+  --palette-fuchsia-300: #eeaafd;
+  --palette-fuchsia-400: #e478fa;
+  --palette-fuchsia-500: #d444f1;
+  --palette-fuchsia-600: #ba24d5;
+  --palette-fuchsia-700: #9f1ab1;
+  --palette-fuchsia-800: #821890;
+  --palette-fuchsia-900: #6f1877;
+  --palette-fuchsia-950: #47104c;
+
+  --palette-pink-50: #fdf2fa;
+  --palette-pink-100: #fce7f6;
+  --palette-pink-200: #fcceee;
+  --palette-pink-300: #faa7e0;
+  --palette-pink-400: #f670c7;
+  --palette-pink-500: #ee46bc;
+  --palette-pink-600: #dd2590;
+  --palette-pink-700: #c11574;
+  --palette-pink-800: #9e165f;
+  --palette-pink-900: #851651;
+  --palette-pink-950: #4e0d30;
+
+  --palette-orange-dark-50: #fff4ed;
+  --palette-orange-dark-100: #ffe6d5;
+  --palette-orange-dark-200: #ffd6ae;
+  --palette-orange-dark-300: #ff9c66;
+  --palette-orange-dark-400: #ff692e;
+  --palette-orange-dark-500: #ff4405;
+  --palette-orange-dark-600: #e62e05;
+  --palette-orange-dark-700: #bc1b06;
+  --palette-orange-dark-800: #97180c;
+  --palette-orange-dark-900: #771a0d;
+  --palette-orange-dark-950: #57130a;
+
+  --palette-orange-50: #fef6ee;
+  --palette-orange-100: #fdead7;
+  --palette-orange-200: #f9dbaf;
+  --palette-orange-300: #f7b27a;
+  --palette-orange-400: #f38744;
+  --palette-orange-500: #ef6820;
+  --palette-orange-600: #e04f16;
+  --palette-orange-700: #b93815;
+  --palette-orange-800: #932f19;
+  --palette-orange-900: #772917;
+  --palette-orange-950: #511c10;
+
+  /* ------------------------------------------------------------------------
+   * Raw Spacing Scale (knowledge/tokens/primitive.md)
+   * ------------------------------------------------------------------------ */
+  --space-0: 0px;
+  --space-0_5: 2px;
+  --space-1: 4px;
+  --space-1_5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --space-40: 160px;
+  --space-48: 192px;
+  --space-56: 224px;
+  --space-64: 256px;
+  --space-80: 320px;
+  --space-96: 384px;
+  --space-120: 480px;
+  --space-140: 560px;
+  --space-160: 640px;
+  --space-180: 720px;
+  --space-192: 768px;
+  --space-256: 1024px;
+  --space-320: 1280px;
+  --space-360: 1366px;
+  --space-400: 1600px;
+  --space-480: 1920px;
+
+  /* Named Spacing Tokens (knowledge/tokens/primitive.md) */
+  --spacing-none: var(--space-0);
+  --spacing-xxs: var(--space-0_5);
+  --spacing-xs: var(--space-1);
+  --spacing-sm: var(--space-1_5);
+  --spacing-md: var(--space-2);
+  --spacing-lg: var(--space-3);
+  --spacing-xl: var(--space-4);
+  --spacing-2xl: var(--space-5);
+  --spacing-3xl: var(--space-6);
+  --spacing-4xl: var(--space-8);
+  --spacing-5xl: var(--space-10);
+  --spacing-6xl: var(--space-12);
+  --spacing-7xl: var(--space-16);
+  --spacing-8xl: var(--space-20);
+  --spacing-9xl: var(--space-24);
+  --spacing-10xl: var(--space-32);
+  --spacing-11xl: var(--space-40);
+
+  /* Container & Width Tokens (knowledge/tokens/primitive.md) */
+  --container-padding-mobile: var(--space-4);
+  --container-padding-desktop: var(--space-8);
+  --container-max-width-desktop: var(--space-320);
+
+  --width-xxs: var(--space-80);
+  --width-xs: var(--space-96);
+  --width-sm: var(--space-120);
+  --width-md: var(--space-140);
+  --width-lg: var(--space-160);
+  --width-xl: var(--space-192);
+  --width-2xl: var(--space-256);
+  --width-3xl: var(--space-320);
+  --width-4xl: var(--space-360);
+  --width-5xl: var(--space-400);
+  --width-6xl: var(--space-480);
+  --paragraph-max-width: var(--space-180);
+
+  /* ------------------------------------------------------------------------
+   * Border Radii (knowledge/tokens/primitive.md)
+   * ------------------------------------------------------------------------ */
+  --radius-none: 0px;
+  --radius-xxs: 2px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 20px;
+  --radius-4xl: 24px;
+  --radius-full: 9999px;
+
+  /* ------------------------------------------------------------------------
+   * Elevation, Shadows, Focus Rings & Backdrop Blurs
+   * (knowledge/foundations/elevation.md)
+   * ------------------------------------------------------------------------ */
+  --shadow-xs: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+  --shadow-sm: 0px 1px 3px 0px rgba(16, 24, 40, 0.1),
+    0px 1px 2px -1px rgba(16, 24, 40, 0.1);
+  --shadow-md: 0px 4px 6px -1px rgba(16, 24, 40, 0.1),
+    0px 2px 4px -2px rgba(16, 24, 40, 0.06);
+  --shadow-lg: 0px 12px 16px -4px rgba(16, 24, 40, 0.08),
+    0px 4px 6px -2px rgba(16, 24, 40, 0.03);
+  --shadow-xl: 0px 20px 24px -4px rgba(16, 24, 40, 0.08),
+    0px 8px 8px -4px rgba(16, 24, 40, 0.03);
+  --shadow-2xl: 0px 24px 48px -12px rgba(16, 24, 40, 0.18);
+  --shadow-3xl: 0px 32px 64px -12px rgba(16, 24, 40, 0.14);
+
+  --shadow-floating-popup: 0px 12px 16px -4px rgba(16, 24, 40, 0.08),
+    0px 4px 6px -2px rgba(16, 24, 40, 0.03),
+    0px 0px 0px 1px rgba(16, 24, 40, 0.04);
+  --shadow-nav-bar: 0px 4px 8px -2px rgba(16, 24, 40, 0.06),
+    0px 2px 4px -2px rgba(16, 24, 40, 0.04);
+
+  --ring-brand: 0px 0px 0px 4px rgba(158, 119, 237, 0.24);
+  --ring-brand-shadow-xs: 0px 1px 2px 0px rgba(16, 24, 40, 0.05),
+    0px 0px 0px 4px rgba(158, 119, 237, 0.24);
+  --ring-brand-shadow-sm: 0px 1px 3px 0px rgba(16, 24, 40, 0.1),
+    0px 1px 2px -1px rgba(16, 24, 40, 0.1),
+    0px 0px 0px 4px rgba(158, 119, 237, 0.24);
+
+  --ring-gray: 0px 0px 0px 4px rgba(152, 162, 179, 0.14);
+  --ring-gray-shadow-xs: 0px 1px 2px 0px rgba(16, 24, 40, 0.05),
+    0px 0px 0px 4px rgba(152, 162, 179, 0.14);
+  --ring-gray-shadow-sm: 0px 1px 3px 0px rgba(16, 24, 40, 0.1),
+    0px 1px 2px -1px rgba(16, 24, 40, 0.1),
+    0px 0px 0px 4px rgba(152, 162, 179, 0.14);
+  --ring-gray-secondary: 0px 0px 0px 4px rgba(152, 162, 179, 0.2);
+
+  --ring-error: 0px 0px 0px 4px rgba(240, 68, 56, 0.24);
+  --ring-error-shadow-xs: 0px 1px 2px 0px rgba(16, 24, 40, 0.05),
+    0px 0px 0px 4px rgba(240, 68, 56, 0.24);
+
+  --blur-sm: 4px;
+  --blur-md: 8px;
+  --blur-lg: 12px;
+  --blur-xl: 20px;
+}
